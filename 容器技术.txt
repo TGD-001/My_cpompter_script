@@ -1,0 +1,7 @@
+#powershell运行此命令，进入docker Linux系统
+docker run -it ubuntu-with-ssh bash
+#进入计算机集群
+ssh tangguodong@10.4.0.21
+
+#进入linxu系统
+wsl -d Ubuntu

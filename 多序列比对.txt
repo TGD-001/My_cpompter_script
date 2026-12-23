@@ -1,0 +1,9 @@
+#从基因注释文件提取基因名相同的基因id，
+#把上述基因id复制到Linux文件，然后在最长转录本搜索相应序列：
+grep -f geneid.txt locust_cds.fa > gene.fa
+#提取相应序列
+seqkit grep -f gene.fa > gene.fa
+#maffa比对多条序列同源性
+mafft --auto ppk28.fa > ppk28_mafft.fa
+mafft --auto --clustalout ppk28_mafft.fa > ppk28.aln
+#jalview查看ppk28.aln
